@@ -1,0 +1,20 @@
+SWEP.Base = "weapon_akm"
+SWEP.Spawnable = true
+SWEP.AdminOnly = false
+SWEP.PrintName = "AKMS"
+SWEP.Author = "Izhevsk Machine-Building Plant"
+SWEP.Instructions = "АКМС — складной вариант автомата Калашникова образца 1959 года под патрон 7.62×39 мм. Газоотводный автомат с поворотным затвором, одиночный и автоматический огонь. Темп стрельбы около 600 выстрелов в минуту, отъёмный магазин на 10, 20 или 30 патронов. Конструкция Михаила Калашникова, ставшая символом советского оружия середины XX века."
+SWEP.Category = "Оружие — штурмовые винтовки"
+SWEP.Slot = 2
+SWEP.SlotPos = 10
+SWEP.WorldModelFake = "models/weapons/arccw/c_ur_ak.mdl"
+SWEP.FakeBodyGroups = "01010020102"
+SWEP.WepSelectIcon2 = Material("pwb/sprites/akm.png")
+SWEP.IconOverride = "entities/arc9_eft_akm.png"
+SWEP.Spray = {}
+for i = 1, 30 do
+	SWEP.Spray[i] = Angle(-0.02 - math.cos(i) * 0.03, math.cos(i * i) * 0.02, 0) * 3.5
+end
+SWEP.Ergonomics = 0.9
+SWEP.weight = 3.5
+SWEP.ShootAnimMul = 8

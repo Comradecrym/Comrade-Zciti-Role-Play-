@@ -1,0 +1,9 @@
+ENT.Type = "anim"
+ENT.Base = "base_gmodentity"
+ENT.PrintName = "Баллон с хлором"
+ENT.Category = "Прочее ZCity"
+ENT.Spawnable = true
+ENT.AdminOnly = true
+ENT.totalparticles = 60
+ENT.Model = "models/props_junk/propanecanister001as.mdl"
+ENT.IconOverride = "vgui/wep_jack_hmcd_chlorine"

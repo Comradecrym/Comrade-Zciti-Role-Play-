@@ -1,0 +1,11 @@
+SWEP.Base = "weapon_svtsvo"
+SWEP.PrintName = "AVT-40"
+SWEP.Spawnable = true
+SWEP.Author = "Izhevsk Machine-Building Plant"
+SWEP.Instructions = "АВТ-40 — автоматическая battle rifle калибра 7.62×54 мм.\n\nСкорострельность 750 выстрелов в минуту."
+SWEP.Category = "Оружие — штурмовые винтовки"
+SWEP.Primary.Automatic = true
+SWEP.Primary.Wait = 0.082
+SWEP.WepSelectIcon2 = Material("vgui/inventory/newernewer/isoki40.png")
+SWEP.WepSelectIcon2box = false
+SWEP.IconOverride = "vgui/inventory/newernewer/isoki40.png"
